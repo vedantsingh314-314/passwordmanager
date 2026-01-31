@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    background-color: rgba(215, 194, 194, 0.641);
+    padding: 12px;
+}
+ul{
+    display: flex;
+    list-style: none;
+   justify-content: right;
+   
+}
+ul li{
+    margin: 0 10px;
+}
+table , td , tr {
+    border: 2px solid black;
+    border-collapse: collapse;
+    padding: 5px 13px;
+    
+}
+table ,th{
+    padding: 0px 5px;
+}
+h1,h2,h3{
+    margin: 20px;
+}
+.container{
+    width: 80vw;
+    margin: 30px;
+}
